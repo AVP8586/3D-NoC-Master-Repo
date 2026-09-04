@@ -1,0 +1,9 @@
+[submodule "3D_RaveNoC"]
+	path = 3D_RaveNoC
+	url = git@github.com:AVP8586/3D-ravenoc.git
+[submodule "3D_NoC_rtl"]
+	path = 3D_NoC_rtl
+	url = git@github.com:AVP8586/3D-NoC-RTL.git
+[submodule "3DNoC-ref"]
+	path = 3DNoC-ref
+	url = git@github.com:VikranthMallru/3DNoC-ref.git
